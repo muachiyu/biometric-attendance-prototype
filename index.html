@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0029a5" />
+    <title>GoBuid｜生物辨識打卡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主要導覽">
+        <a class="brand" href="#" aria-label="GoBuid 首頁"><img src="assets/gb-logo.svg" alt="GoBuid" /></a>
+        <div class="project-switcher">
+          <span class="eyebrow">目前專案</span>
+          <button class="project-button" type="button">
+            <span class="project-avatar">CR</span>
+            <span><strong>Creston Residences</strong><small>SG · Main Builder</small></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+        </div>
+        <nav class="nav-list">
+          <button class="nav-item" data-view="workers" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>員工管理</span>
+          </button>
+          <button class="nav-item" data-view="enrollment" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11V5a2 2 0 0 1 2-2h6M21 11V5a2 2 0 0 0-2-2h-4M3 15v4a2 2 0 0 0 2 2h6M21 15v4a2 2 0 0 1-2 2h-4M8 10h.01M16 10h.01M8.5 15a5 5 0 0 0 7 0"/></svg>
+            <span>臉部資料設定</span>
+          </button>
+          <button class="nav-item" data-view="clock" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>現場打卡</span>
+          </button>
+          <button class="nav-item active" data-view="attendance" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16V4"/></svg>
+            <span>出勤與覆核</span><span class="nav-count">4</span>
+          </button>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="language-switch" role="group" aria-label="介面語言">
+            <button type="button" data-locale="zh-TW" aria-pressed="false">繁中</button>
+            <button type="button" data-locale="en" aria-pressed="true">EN</button>
+          </div>
+          <button class="nav-item" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.83 2.83-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1.03 1.56V21h-4v-.08A1.7 1.7 0 0 0 8.95 19.4a1.7 1.7 0 0 0-1.88.34l-.06.06-2.83-2.83.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.03H3v-4h.08A1.7 1.7 0 0 0 4.6 8.95a1.7 1.7 0 0 0-.34-1.88l-.06-.06 2.83-2.83.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1.03-1.56V3h4v.08A1.7 1.7 0 0 0 15.05 4.6a1.7 1.7 0 0 0 1.88-.34l.06-.06 2.83 2.83-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.56 1.03H21v4h-.08A1.7 1.7 0 0 0 19.4 15Z"/></svg>
+            <span>設定</span>
+          </button>
+          <div class="user-card">
+            <div class="avatar avatar-blue">LT</div>
+            <span><strong>Lee Tze Wei</strong><small>公司管理員</small></span>
+            <button class="icon-button compact" aria-label="帳號選單" type="button">•••</button>
+          </div>
+        </div>
+      </aside>
+
+      <header class="mobile-header">
+        <a class="brand" href="#" aria-label="GoBuid 首頁"><img src="assets/gb-logo.svg" alt="GoBuid" /></a>
+        <div class="mobile-header-actions">
+          <div class="language-switch compact-switch" role="group" aria-label="介面語言">
+            <button type="button" data-locale="zh-TW" aria-pressed="false">繁中</button>
+            <button type="button" data-locale="en" aria-pressed="true">EN</button>
+          </div>
+          <button class="icon-button" id="mobileMenu" aria-label="開啟選單" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <section class="view" id="view-workers" data-title="員工管理">
+          <div class="page-header">
+            <div><p class="breadcrumb">人力管理 / 員工</p><h1>員工管理</h1><p>管理專案人員資料、指派與臉部辨識狀態。</p></div>
+            <div class="header-actions"><button class="button secondary" type="button">批次匯入</button><button class="button primary" data-view="enrollment" type="button">＋ 新增員工</button></div>
+          </div>
+          <div class="filter-bar">
+            <label class="search-field"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="workerSearch" type="search" placeholder="搜尋姓名、Worker ID 或公司" /></label>
+            <button class="filter-chip" type="button">專案：Creston Residences <span>⌄</span></button>
+            <button class="filter-chip" type="button">臉部狀態：全部 <span>⌄</span></button>
+            <button class="filter-chip" type="button">啟用中 <span>⌄</span></button>
+            <span class="result-count">共 248 位</span>
+          </div>
+          <div class="table-shell">
+            <table class="data-table" id="workerTable">
+              <thead><tr><th>員工</th><th>Worker ID</th><th>雇主公司</th><th>Work Pass</th><th>Trade</th><th>專案</th><th>臉部狀態</th><th>人員狀態</th></tr></thead>
+              <tbody>
+                <tr data-worker="arif"><td><div class="person-cell"><div class="avatar avatar-teal">AR</div><span><strong>Arif Rahman</strong><small>Bangladesh</small></span></div></td><td>WRK-2048</td><td>Hexa Build Pte Ltd</td><td>WP</td><td>Reinforced Concrete</td><td>Creston Residences</td><td><span class="status positive"><i></i>可使用</span></td><td><span class="status neutral">啟用中</span></td></tr>
+                <tr data-worker="rajesh"><td><div class="person-cell"><div class="avatar avatar-orange">RK</div><span><strong>Rajesh Kumar</strong><small>India</small></span></div></td><td>WRK-2053</td><td>NSG Engineering</td><td>WP</td><td>Electrical</td><td>Creston Residences</td><td><span class="status warning"><i></i>需要更新</span></td><td><span class="status neutral">啟用中</span></td></tr>
+                <tr data-worker="ming"><td><div class="person-cell"><div class="avatar avatar-purple">MC</div><span><strong>Ming Chao</strong><small>China</small></span></div></td><td>WRK-2061</td><td>Lee Formwork Pte Ltd</td><td>S Pass</td><td>Formwork</td><td>Creston Residences</td><td><span class="status info"><i></i>處理中</span></td><td><span class="status neutral">啟用中</span></td></tr>
+                <tr data-worker="sok"><td><div class="person-cell"><div class="avatar avatar-pink">SV</div><span><strong>Sok Vanna</strong><small>Cambodia</small></span></div></td><td>WRK-2070</td><td>Megacity Contractors</td><td>WP</td><td>General Worker</td><td>Creston Residences</td><td><span class="status negative"><i></i>未設定</span></td><td><span class="status neutral">啟用中</span></td></tr>
+                <tr data-worker="dinesh"><td><div class="person-cell"><div class="avatar avatar-blue">DP</div><span><strong>Dinesh Perera</strong><small>Sri Lanka</small></span></div></td><td>WRK-2082</td><td>Hexa Build Pte Ltd</td><td>WP</td><td>Scaffolding</td><td>Northbank Tower</td><td><span class="status positive"><i></i>可使用</span></td><td><span class="status muted">已停用</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="view" id="view-enrollment" data-title="新增員工">
+          <div class="page-header compact-header">
+            <div><button class="text-link" data-view="workers" type="button">← 返回員工管理</button><h1>新增員工</h1><p>建立人員資料並完成臉部生物特徵註冊。</p></div>
+            <div class="draft-actions"><span class="autosave"><i></i>草稿已自動儲存</span><button class="button secondary small" id="fillDemoWorker" type="button">帶入 Demo 資料</button></div>
+          </div>
+          <div class="wizard-layout">
+            <aside class="stepper" aria-label="新增員工步驟">
+              <button class="step active" data-step="1" type="button"><span>1</span><div><strong>基本資料</strong><small>身分與工作證件</small></div></button>
+              <i class="step-line"></i>
+              <button class="step" data-step="2" type="button"><span>2</span><div><strong>工作資料</strong><small>公司、工種與專案</small></div></button>
+              <i class="step-line"></i>
+              <button class="step" data-step="3" type="button"><span>3</span><div><strong>臉部資料</strong><small>照片與資料同意</small></div></button>
+            </aside>
+            <div class="form-card">
+              <section class="wizard-panel" data-wizard-panel="1" aria-labelledby="stepOneTitle">
+                <div class="form-card-header"><div><span class="eyebrow blue">步驟 1 / 3</span><h2 id="stepOneTitle">輸入基本資料</h2><p>使用員工的法定姓名與有效工作證件建立人員檔案。</p></div><span class="required-note">* 必填欄位</span></div>
+                <div class="form-body form-grid">
+                  <label class="field field-full"><span>法定姓名 <b>*</b></span><input id="legalName" name="legalName" autocomplete="name" aria-describedby="legalNameError" /><small class="field-error" id="legalNameError" aria-live="polite"></small></label>
+                  <label class="field"><span>Worker ID</span><input id="workerId" name="workerId" value="WRK-2095" readonly aria-readonly="true" /><small class="field-hint">儲存後將使用此識別碼。</small></label>
+                  <label class="field"><span>國籍 <b>*</b></span><select id="nationality" name="nationality" aria-describedby="nationalityError"><option value="">選擇國籍</option><option>Bangladesh</option><option>China</option><option>India</option><option>Malaysia</option><option>Singapore</option><option>Sri Lanka</option><option>Cambodia</option></select><small class="field-error" id="nationalityError" aria-live="polite"></small></label>
+                  <label class="field"><span>Work Pass 類型 <b>*</b></span><select id="workPassType" name="workPassType" aria-describedby="workPassTypeError"><option value="">選擇 Work Pass 類型</option><option>WP</option><option>S Pass</option><option>EP</option><option>Other</option></select><small class="field-error" id="workPassTypeError" aria-live="polite"></small></label>
+                  <label class="field"><span>Work Pass 號碼 <b>*</b></span><input id="workPassNumber" name="workPassNumber" maxlength="10" autocomplete="off" placeholder="例如 FIN1234567" aria-describedby="workPassNumberHint workPassNumberError" /><small class="field-hint" id="workPassNumberHint">使用 7–10 位英文字母與數字。</small><small class="field-error" id="workPassNumberError" aria-live="polite"></small></label>
+                  <label class="field"><span>Work Pass 到期日 <b>*</b></span><input id="workPassExpiry" name="workPassExpiry" type="date" aria-describedby="workPassExpiryError" /><small class="field-error" id="workPassExpiryError" aria-live="polite"></small></label>
+                </div>
+                <div class="form-footer"><span></span><div><button class="button tertiary finish-later" data-view="workers" type="button">稍後完成</button><button class="button primary" data-next-step="2" type="button">繼續：工作資料 <span>→</span></button></div></div>
+              </section>
+
+              <section class="wizard-panel hidden" data-wizard-panel="2" aria-labelledby="stepTwoTitle">
+                <div class="form-card-header"><div><span class="eyebrow blue">步驟 2 / 3</span><h2 id="stepTwoTitle">設定工作資料</h2><p>指派雇主、工種與專案，讓員工出現在正確的工地名單。</p></div><span class="required-note">* 必填欄位</span></div>
+                <div class="form-body form-grid">
+                  <label class="field field-full"><span>雇主公司 <b>*</b></span><select id="employer" name="employer" aria-describedby="employerError"><option value="">選擇雇主公司</option><option>Hexa Build Pte Ltd</option><option>NSG Engineering</option><option>Lee Formwork Pte Ltd</option><option>Megacity Contractors</option></select><small class="field-error" id="employerError" aria-live="polite"></small></label>
+                  <label class="field"><span>Trade <b>*</b></span><select id="trade" name="trade" aria-describedby="tradeError"><option value="">選擇 Trade</option><option>Reinforced Concrete</option><option>Electrical</option><option>Formwork</option><option>General Worker</option><option>Scaffolding</option></select><small class="field-error" id="tradeError" aria-live="polite"></small></label>
+                  <label class="field"><span>指派專案 <b>*</b></span><select id="assignedProject" name="assignedProject" aria-describedby="assignedProjectError"><option value="">選擇專案</option><option>Creston Residences</option><option>Northbank Tower</option></select><small class="field-error" id="assignedProjectError" aria-live="polite"></small></label>
+                  <label class="field"><span>到職日期</span><input id="startDate" name="startDate" type="date" /></label>
+                  <div class="field"><span>Worker status</span><label class="status-toggle"><input id="workerActive" name="workerActive" type="checkbox" checked /><span class="toggle-track"><i></i></span><span class="toggle-copy"><strong>啟用中</strong><small>員工可被指派至專案並使用打卡功能。</small></span></label></div>
+                </div>
+                <div class="form-footer"><button class="button secondary" data-step="1" type="button">返回上一步</button><div><button class="button tertiary finish-later" data-view="workers" type="button">稍後完成</button><button class="button primary" data-next-step="3" type="button">繼續：臉部資料 <span>→</span></button></div></div>
+              </section>
+
+              <section class="wizard-panel hidden" data-wizard-panel="3" aria-labelledby="stepThreeTitle">
+                <div class="form-card-header"><div><span class="eyebrow blue">步驟 3 / 3</span><h2 id="stepThreeTitle">設定臉部資料</h2><p>上傳 1–3 張清晰照片，系統會建立加密生物特徵模板。</p></div><span class="secure-note"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>安全處理</span></div>
+                <div class="worker-summary"><div class="avatar avatar-blue" id="enrollmentInitials">NW</div><div><small>正在新增</small><strong id="enrollmentWorkerName">新員工</strong></div><span id="enrollmentWorkerId">WRK-2095</span></div>
+                <div class="privacy-callout"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>照片如何被使用？</strong><p>照片只用於建立臉部特徵模板；打卡影像驗證完成後不會作為一般附件保存。</p></div><button type="button" class="text-link">了解資料政策</button></div>
+                <div class="upload-zone" id="uploadZone" tabindex="0" role="button" aria-label="上傳員工照片">
+                  <div class="upload-icon"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></div>
+                  <div><strong>拖放照片到這裡，或點擊選擇檔案</strong><p>JPG、PNG · 每張上限 10 MB · 建議正面、不戴口罩</p></div>
+                  <button class="button secondary small" type="button">選擇照片</button>
+                </div>
+                <div class="photo-grid">
+                  <article class="photo-quality good">
+                    <div class="photo-preview worker-portrait portrait-arif"><div class="hard-hat"></div><div class="face"><i></i><i></i><b></b></div><span class="photo-check">✓</span></div>
+                    <div class="photo-details"><div><strong>正面照片</strong><span class="status positive">品質良好</span></div><ul><li class="pass">單一人臉</li><li class="pass">正面角度</li><li class="pass">光線清晰</li><li class="pass">無明顯遮擋</li></ul></div>
+                    <button class="icon-button remove-photo" aria-label="移除照片" type="button">×</button>
+                  </article>
+                  <article class="photo-quality bad">
+                    <div class="photo-preview worker-portrait portrait-dark"><div class="hard-hat"></div><div class="face"><i></i><i></i><b></b></div><span class="photo-check">!</span></div>
+                    <div class="photo-details"><div><strong>側面照片</strong><span class="status negative">需要替換</span></div><p class="error-copy">臉部角度過大且光線不足，請改用正面、明亮的照片。</p><button type="button" class="text-link">重新上傳</button></div>
+                    <button class="icon-button remove-photo" aria-label="移除照片" type="button">×</button>
+                  </article>
+                </div>
+                <label class="consent-row"><input type="checkbox" id="consentCheck" /><span class="custom-check"></span><span>我已確認員工知悉並同意使用臉部資料進行身分驗證，且公司有權依資料政策處理此資料。</span></label>
+                <div class="form-footer"><button class="button secondary" data-step="2" type="button">返回上一步</button><div><button class="button tertiary finish-later" data-view="workers" type="button">稍後完成</button><button class="button primary" id="completeEnrollment" type="button" disabled>完成並啟用辨識</button></div></div>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="view-clock" data-title="現場打卡">
+          <div class="clock-page">
+            <div class="clock-intro" id="clockSetup">
+              <div class="clock-title"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M3 11V5a2 2 0 0 1 2-2h6M21 11V5a2 2 0 0 0-2-2h-4M3 15v4a2 2 0 0 0 2 2h6M21 15v4a2 2 0 0 1-2 2h-4M8 10h.01M16 10h.01M8.5 15a5 5 0 0 0 7 0"/></svg></span><div><p class="breadcrumb">Manpower / 現場打卡</p><h1>啟動打卡工作階段</h1><p>確認專案與裝置狀態後，即可開始連續辨識現場人員。</p></div></div>
+              <div class="setup-grid">
+                <div class="setup-form">
+                  <label class="field"><span>專案</span><button class="select-control" type="button"><span><small>CR</small><b>Creston Residences</b></span><i>⌄</i></button></label>
+                  <label class="field"><span>工地／打卡地點</span><button class="select-control" type="button"><span><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2"/></svg><b>Main Gate A</b></span><i>⌄</i></button></label>
+                  <label class="field"><span>裝置／出入口名稱</span><button class="select-control" type="button"><span><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 18h6"/></svg><b>Gate Tablet 01</b></span><i>⌄</i></button></label>
+                </div>
+                <div class="readiness-card"><div class="readiness-header"><div><strong>裝置檢查</strong><p>開始前確認現場環境可正常使用</p></div><span class="readiness-score">4 / 4</span></div>
+                  <ul class="check-list"><li><span class="check success">✓</span><div><strong>相機權限</strong><small>前置相機已開啟</small></div><span class="status positive">正常</span></li><li><span class="check success">✓</span><div><strong>網路連線</strong><small>延遲 42 ms</small></div><span class="status positive">穩定</span></li><li><span class="check success">✓</span><div><strong>專案人員名單</strong><small>248 位 · 剛剛更新</small></div><span class="status positive">最新</span></li><li><span class="check success">✓</span><div><strong>裝置時間</strong><small>Asia/Singapore · UTC+8</small></div><span class="status positive">已同步</span></li></ul>
+                </div>
+              </div>
+              <div class="setup-footer"><div class="supervisor-note"><div class="avatar avatar-blue">LT</div><span><small>本次監督者</small><strong>Lee Tze Wei</strong></span></div><button class="button primary large" id="startSession" type="button">開始連續辨識 <span>→</span></button></div>
+            </div>
+
+            <div class="scanner-screen hidden" id="scannerScreen">
+              <header class="session-bar"><div class="session-project"><button class="icon-button dark" id="endSession" aria-label="結束工作階段" type="button">←</button><span><small>CRESTON RESIDENCES</small><strong>Main Gate A</strong></span></div><div class="session-meta"><span class="connection"><i></i>連線穩定</span><span>今日 <strong id="sessionCount">37</strong> 人</span><div class="avatar avatar-light">LT</div></div></header>
+              <div class="scanner-layout">
+                <section class="camera-panel">
+                  <div class="camera-stage" id="cameraStage">
+                    <div class="camera-gradient"></div><div class="site-lines"></div>
+                    <div class="worker-camera-art" aria-hidden="true"><div class="torso"></div><div class="neck"></div><div class="camera-face"><i class="ear left"></i><i class="ear right"></i><i class="eye left"></i><i class="eye right"></i><b></b></div><div class="camera-hat"><i></i></div></div>
+                    <div class="face-frame"><i></i><i></i><i></i><i></i><span class="scan-line"></span></div>
+                    <div class="camera-top"><span class="status-chip"><i></i>被動活體檢測已開啟</span><button class="icon-button camera-flip" type="button" aria-label="切換相機"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-2h6l2 2h4v12H3Z"/><path d="m9 12 2-2 2 2M11 10v5"/></svg></button></div>
+                    <div class="camera-prompt" id="cameraPrompt"><strong>請面向鏡頭</strong><span>保持一個手臂的距離</span></div>
+                    <div class="recognition-result hidden" id="recognitionResult"><span class="result-icon">✓</span><div><small id="resultType">CLOCK IN</small><h2 id="resultName">Arif Rahman</h2><p><span id="resultTime">07:42</span> · Main Gate A</p></div><button class="button white small" id="fixResult" type="button">修正</button></div>
+                    <div class="recognition-error hidden" id="recognitionError"><span class="result-icon warning-icon">!</span><div><h2 id="errorTitle">需要再試一次</h2><p id="errorMessage">請移除口罩並面向鏡頭。</p></div><div><button class="button white small" id="retryScan" type="button">重新辨識</button><button class="button ghost-light small" id="manualMode" type="button">人工處理</button></div></div>
+                  </div>
+                  <div class="scan-controls"><button class="button primary large scan-button" id="simulateScan" type="button"><span class="scan-dot"></span>模擬辨識下一位</button><button class="button secondary large" id="simulateError" type="button">模擬失敗狀態</button></div>
+                </section>
+                <aside class="recent-panel"><div class="recent-header"><div><span class="eyebrow">即時紀錄</span><h2>最近打卡</h2></div><span class="live-label"><i></i>LIVE</span></div>
+                  <div class="today-summary"><span><strong>29</strong><small>Clock In</small></span><span><strong>8</strong><small>Clock Out</small></span><span><strong>2</strong><small>待覆核</small></span></div>
+                  <div class="recent-list" id="recentList">
+                    <article><div class="avatar avatar-teal">AR</div><div><strong>Arif Rahman</strong><small>Hexa Build · WRK-2048</small><span><b class="in">IN</b> 07:42</span></div><button class="icon-button compact" type="button">•••</button></article>
+                    <article><div class="avatar avatar-orange">RK</div><div><strong>Rajesh Kumar</strong><small>NSG Engineering · WRK-2053</small><span><b class="in">IN</b> 07:40</span></div><button class="icon-button compact" type="button">•••</button></article>
+                    <article class="pending"><div class="avatar avatar-purple">MC</div><div><strong>Ming Chao</strong><small>Lee Formwork · WRK-2061</small><span><b class="review">待覆核</b> 07:38</span></div><button class="icon-button compact" type="button">•••</button></article>
+                  </div>
+                  <button class="button tertiary full" data-view="attendance" type="button">查看今日全部紀錄</button>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="view active" id="view-attendance" data-title="出勤與覆核">
+          <div class="page-header">
+            <div><p class="breadcrumb">Manpower / Attendance</p><h1>出勤與覆核</h1><p>查看即時打卡、處理異常並保留完整稽核歷程。</p></div>
+            <div class="header-actions"><button class="button secondary" type="button">匯出紀錄</button><button class="button primary" data-view="clock" type="button"><span class="button-dot"></span>啟動現場打卡</button></div>
+          </div>
+          <div class="priority-strip">
+            <div class="priority-main"><span class="priority-icon"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01M10.3 3.7 2.8 17a2 2 0 0 0 1.7 3h15a2 2 0 0 0 1.7-3L13.7 3.7a2 2 0 0 0-3.4 0Z"/></svg></span><div><strong>4 筆紀錄需要覆核</strong><p>包含 2 筆人工打卡、1 筆低信心比對與 1 筆缺少 Clock Out。</p></div></div><button class="button warning-button" data-tab="review" type="button">開始處理</button>
+          </div>
+          <div class="metrics-row"><article><span>今日在場</span><strong>187</strong><small><i class="trend-up">↑ 12</i> 相較昨日同時間</small></article><article><span>今日已打卡</span><strong>229 <i>/ 248</i></strong><small>92.3% 專案人員</small></article><article><span>待覆核</span><strong class="warning-text">4</strong><small>最早等待 42 分鐘</small></article><article><span>裝置狀態</span><strong class="device-health"><i></i>3 / 3</strong><small>所有出入口均在線</small></article></div>
+          <div class="table-card">
+            <div class="tabs" role="tablist"><button class="tab active" data-tab="all" type="button">全部紀錄 <span>248</span></button><button class="tab" data-tab="review" type="button">待覆核 <span class="alert-count">4</span></button><button class="tab" data-tab="incomplete" type="button">未完成出勤 <span>7</span></button></div>
+            <div class="table-toolbar"><label class="search-field"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="attendanceSearch" type="search" placeholder="搜尋員工或 Worker ID" /></label><div class="toolbar-filters"><button class="filter-chip" type="button">今天，17 Jul <span>⌄</span></button><button class="filter-chip" type="button">全部出入口 <span>⌄</span></button><button class="icon-button bordered" type="button" aria-label="更多篩選"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg></button></div></div>
+            <div class="table-shell flush"><table class="data-table attendance-table" id="attendanceTable"><thead><tr><th>員工</th><th>公司</th><th>Clock In</th><th>Clock Out</th><th>出入口</th><th>來源</th><th>辨識狀態</th><th>同步</th><th></th></tr></thead><tbody>
+              <tr data-state="normal" data-worker="arif"><td><div class="person-cell"><div class="avatar avatar-teal">AR</div><span><strong>Arif Rahman</strong><small>WRK-2048</small></span></div></td><td>Hexa Build</td><td><strong>07:42</strong></td><td><span class="muted-dash">—</span></td><td>Main Gate A</td><td><span class="source-icon biometric">◎</span>生物辨識</td><td><span class="status positive"><i></i>已確認</span></td><td><span class="sync-ok">✓ 已同步</span></td><td><button class="icon-button compact">•••</button></td></tr>
+              <tr data-state="normal" data-worker="rajesh"><td><div class="person-cell"><div class="avatar avatar-orange">RK</div><span><strong>Rajesh Kumar</strong><small>WRK-2053</small></span></div></td><td>NSG Engineering</td><td><strong>07:40</strong></td><td><span class="muted-dash">—</span></td><td>Main Gate A</td><td><span class="source-icon biometric">◎</span>生物辨識</td><td><span class="status positive"><i></i>已確認</span></td><td><span class="sync-ok">✓ 已同步</span></td><td><button class="icon-button compact">•••</button></td></tr>
+              <tr data-state="review" class="needs-review" data-worker="ming"><td><div class="person-cell"><div class="avatar avatar-purple">MC</div><span><strong>Ming Chao</strong><small>WRK-2061</small></span></div></td><td>Lee Formwork</td><td><strong>07:38</strong></td><td><span class="muted-dash">—</span></td><td>Main Gate A</td><td><span class="source-icon manual">✎</span>人工打卡</td><td><span class="status warning"><i></i>待覆核</span></td><td><span class="sync-ok">✓ 已同步</span></td><td><button class="icon-button compact">•••</button></td></tr>
+              <tr data-state="review" class="needs-review" data-worker="sok"><td><div class="person-cell"><div class="avatar avatar-pink">SV</div><span><strong>Sok Vanna</strong><small>WRK-2070</small></span></div></td><td>Megacity Contractors</td><td><strong>07:34</strong></td><td><span class="muted-dash">—</span></td><td>Loading Bay</td><td><span class="source-icon biometric">◎</span>生物辨識</td><td><span class="status warning"><i></i>低信心</span></td><td><span class="sync-ok">✓ 已同步</span></td><td><button class="icon-button compact">•••</button></td></tr>
+              <tr data-state="incomplete" class="needs-review" data-worker="dinesh"><td><div class="person-cell"><div class="avatar avatar-blue">DP</div><span><strong>Dinesh Perera</strong><small>WRK-2082</small></span></div></td><td>Hexa Build</td><td><strong>16 Jul, 07:21</strong></td><td><span class="status negative"><i></i>缺少紀錄</span></td><td>Main Gate B</td><td><span class="source-icon biometric">◎</span>生物辨識</td><td><span class="status warning"><i></i>待覆核</span></td><td><span class="sync-ok">✓ 已同步</span></td><td><button class="icon-button compact">•••</button></td></tr>
+              <tr data-state="review" class="needs-review" data-worker="nur"><td><div class="person-cell"><div class="avatar avatar-green">NA</div><span><strong>Nur Aiman</strong><small>WRK-2094</small></span></div></td><td>NSG Engineering</td><td><strong>07:17</strong></td><td><span class="muted-dash">—</span></td><td>Main Gate B</td><td><span class="source-icon offline">⇅</span>離線人工</td><td><span class="status warning"><i></i>待覆核</span></td><td><span class="status info"><i></i>排隊中</span></td><td><button class="icon-button compact">•••</button></td></tr>
+            </tbody></table></div>
+            <div class="pagination"><span>顯示 1–6，共 248 筆</span><div><button class="icon-button bordered" disabled>‹</button><button class="page-number active">1</button><button class="page-number">2</button><button class="page-number">3</button><span>…</span><button class="page-number">42</button><button class="icon-button bordered">›</button></div></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+    <aside class="detail-drawer" id="detailDrawer" aria-hidden="true" aria-label="紀錄詳情">
+      <header><div><span class="status warning"><i></i>待覆核</span><h2>人工打卡紀錄</h2><p>ATT-20260717-0381</p></div><button class="icon-button" id="closeDrawer" aria-label="關閉詳情" type="button">×</button></header>
+      <div class="drawer-body">
+        <div class="drawer-person"><div class="avatar avatar-purple large-avatar">MC</div><div><h3 id="drawerWorker">Ming Chao</h3><p>WRK-2061 · Lee Formwork Pte Ltd</p></div></div>
+        <section class="detail-section"><div class="section-heading"><h3>打卡內容</h3><span>17 Jul 2026</span></div><dl class="detail-grid"><div><dt>動作</dt><dd><span class="event-badge in">CLOCK IN</span></dd></div><div><dt>時間</dt><dd>07:38:21</dd></div><div><dt>專案</dt><dd>Creston Residences</dd></div><div><dt>出入口</dt><dd>Main Gate A</dd></div><div><dt>來源</dt><dd>人工打卡</dd></div><div><dt>監督者</dt><dd>Lee Tze Wei</dd></div></dl></section>
+        <section class="detail-section warning-section"><div class="section-heading"><h3>需要覆核的原因</h3></div><p><strong>臉部辨識多次失敗</strong></p><p>現場光線不足，監督者已核對工作證並建立人工打卡。</p></section>
+        <section class="detail-section"><div class="section-heading"><h3>稽核歷程</h3><span>不可修改</span></div><ol class="audit-timeline"><li class="done"><i></i><div><strong>建立人工 Clock In</strong><p>Lee Tze Wei · Gate Tablet 01</p><time>07:38:21</time></div></li><li><i></i><div><strong>已同步至 GoBuid</strong><p>系統自動處理</p><time>07:38:26</time></div></li><li class="current"><i></i><div><strong>等待專案管理員覆核</strong><p>已等待 42 分鐘</p></div></li></ol></section>
+      </div>
+      <footer><button class="button destructive-text" id="rejectRecord" type="button">拒絕紀錄</button><div><button class="button secondary" id="editRecord" type="button">修正</button><button class="button primary" id="approveRecord" type="button">核准紀錄</button></div></footer>
+    </aside>
+
+    <div class="modal-backdrop hidden" id="modalBackdrop"></div>
+    <div class="modal hidden" id="manualModal" role="dialog" aria-modal="true" aria-labelledby="manualTitle">
+      <header><div><span class="eyebrow blue">現場例外處理</span><h2 id="manualTitle">人工建立打卡</h2></div><button class="icon-button" data-close-modal type="button">×</button></header>
+      <div class="modal-body"><div class="warning-inline"><span>!</span><p>此紀錄不會標示為生物辨識，並需要專案管理員覆核。</p></div><label class="field"><span>搜尋員工</span><div class="search-field full"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input value="Ming Chao · WRK-2061" /></div></label><label class="field"><span>打卡動作</span><div class="segmented"><button class="active" type="button">Clock In</button><button type="button">Clock Out</button></div></label><label class="field"><span>人工打卡原因 <b>*</b></span><select><option>臉部辨識多次失敗</option><option>臉部資料尚未設定</option><option>網路或服務中斷</option><option>其他</option></select></label><label class="field"><span>補充說明</span><textarea rows="3" placeholder="說明已核對的身分資料或現場情況">現場光線不足，已核對工作證。</textarea></label></div>
+      <footer><button class="button secondary" data-close-modal type="button">取消</button><button class="button primary" id="submitManual" type="button">建立待覆核紀錄</button></footer>
+    </div>
+
+    <div class="toast-stack" aria-live="polite" aria-atomic="true" id="toastStack"></div>
+
+    <nav class="mobile-bottom-nav" aria-label="行動版導覽">
+      <button data-view="workers"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg><span>員工</span></button>
+      <button data-view="clock"><span class="mobile-clock-icon"><svg viewBox="0 0 24 24"><path d="M3 11V5a2 2 0 0 1 2-2h6M21 11V5a2 2 0 0 0-2-2h-4M3 15v4a2 2 0 0 0 2 2h6M21 15v4a2 2 0 0 1-2 2h-4M8 10h.01M16 10h.01M8.5 15a5 5 0 0 0 7 0"/></svg></span><span>打卡</span></button>
+      <button class="active" data-view="attendance"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16V4"/></svg><span>出勤</span></button>
+    </nav>
+    <script src="i18n.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
